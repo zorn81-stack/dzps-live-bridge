@@ -1,0 +1,13 @@
+name: DZPS Live Bridge
+version: '0.1.0'
+slug: dzps_live_bridge
+description: Lokalny test wyswietlania widgetu VolleyStation
+arch:
+  - amd64
+startup: application
+boot: manual
+init: false
+options:
+  widget_id: 2604737
+schema:
+  widget_id: int
